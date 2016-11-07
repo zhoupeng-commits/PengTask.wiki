@@ -88,6 +88,18 @@ finished. total time: 90.177s
 11、操作完成后，点击开机按钮即可
 
 
+如果在操作的过程中出现以下的错误
+**FAILED (remote: not supported in locked device)**
+
+可以通过改指令解决
+fastboot oem unlock
+
+然后通过音量键选择YES
+而后需要重启
+
+然后再从开始进行刷机
+
+
 国内Android7下载链接：
 牛轧7.0
 20161011（给了高通时钟服务的平台权限）
