@@ -85,6 +85,8 @@ writing 'recovery'...
 OKAY [ 62.092s]
 finished. total time: 90.177s
 
+11、操作完成后，点击开机按钮即可
+
 
 国内Android7下载链接：
 牛轧7.0
