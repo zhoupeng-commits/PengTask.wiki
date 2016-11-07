@@ -84,3 +84,20 @@ OKAY [ 28.080s]
 writing 'recovery'...
 OKAY [ 62.092s]
 finished. total time: 90.177s
+
+
+国内Android7下载链接：
+牛轧7.0
+20161011（给了高通时钟服务的平台权限）
+链接：http://pan.baidu.com/s/1dF7LxGd 密码：oxaz
+牛轧7.1
+20161021（更新到NDE63P牛轧7.1；添加了Pixel的启动动画，声音和导航栏；最新版的Pixel Launcher并使用了圆形图标；但还没能使用google assistant）
+链接：http://pan.baidu.com/s/1ch3Nsy 密码：n923
+20161025（在设置中集成壁纸选择器、Google Backup＆Sync、Google存储空间管理器，在设置中添加手势菜单，在开发人员选项中启用色温设置，默认使用Ustwo壁纸，圆形图标，Google Assisant已经可以使用了）
+链接：http://pan.baidu.com/s/1nvsCMQP 密码：lmd1
+20161101（修复用户切换，删除旧的声音数据和添加铃声迁移，固定网络共享功能，修复dirtycow exploit）
+链接：http://pan.baidu.com/s/1c2MbDpI 密码：8ni4
+20161103（添加GmsCoreSetup、添加Google VR服务、在设置上添加help uri、使用Pixel的色调）
+链接：http://pan.baidu.com/s/1jI6q3UQ 密码：z4rd
+
+
