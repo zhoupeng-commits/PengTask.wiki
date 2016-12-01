@@ -32,3 +32,7 @@ public class LogUtil {
     }
 }
 ```
+
+
+### 2、AndroidStudio关联不上Android源码
+   http://blog.csdn.net/lonewolf521125/article/details/51331084
